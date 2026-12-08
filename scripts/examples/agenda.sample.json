@@ -1,0 +1,53 @@
+{
+  "meeting": "Pilot extension pricing review",
+  "desired_outcome": "Agree the pilot extension price option and the start date, so the pilot sites can be told by Friday",
+  "outcome_type": "decision",
+  "slot_minutes": 60,
+  "buffer_minutes": 5,
+  "attendees": [
+    {"role": "Head of Sales", "why": "owns the price and the customer conversation"},
+    {"role": "Finance lead", "why": "checks margin on each option"},
+    {"role": "Head of Customer Success", "why": "knows what the pilot sites have used"},
+    {"role": "Product lead", "why": "confirms what the extension includes"}
+  ],
+  "pre_reads": [
+    {"id": "PR1", "title": "Pilot results, week 8", "link": "pilot/week8-results.pdf", "read_minutes": 8},
+    {"id": "PR2", "title": "Price options sheet, version 3", "link": "pricing/options-v3.xlsx", "read_minutes": 7}
+  ],
+  "items": [
+    {
+      "title": "Pilot results and open issues",
+      "owner": "Head of Customer Success",
+      "minutes": 5,
+      "type": "inform",
+      "pre_reads": ["PR1"]
+    },
+    {
+      "title": "Compare the three price options",
+      "owner": "Head of Sales",
+      "minutes": 15,
+      "type": "discuss",
+      "pre_reads": ["PR2"]
+    },
+    {
+      "title": "Effect on list price for other accounts",
+      "owner": "Finance lead",
+      "minutes": 10,
+      "type": "discuss",
+      "pre_reads": ["PR2"]
+    },
+    {
+      "title": "Choose the extension price option and start date",
+      "owner": "Head of Sales",
+      "minutes": 20,
+      "type": "decide",
+      "decision": "One of options A, B or C, with a start date no later than the next billing cycle"
+    },
+    {
+      "title": "Actions, owners and the note to pilot sites",
+      "owner": "Head of Customer Success",
+      "minutes": 5,
+      "type": "discuss"
+    }
+  ]
+}

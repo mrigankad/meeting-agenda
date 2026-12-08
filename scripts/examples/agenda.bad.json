@@ -1,0 +1,19 @@
+{
+  "meeting": "Pricing",
+  "desired_outcome": "",
+  "outcome_type": "decision",
+  "slot_minutes": 30,
+  "buffer_minutes": 0,
+  "attendees": [
+    {"role": "team"},
+    {"role": "Sales"}
+  ],
+  "pre_reads": [
+    {"id": "PR1", "title": "Deck", "link": "", "read_minutes": 20}
+  ],
+  "items": [
+    {"title": "Update", "owner": "team", "minutes": 25, "type": "inform", "pre_reads": ["PR9"]},
+    {"title": "Chat about options", "owner": "", "minutes": 10, "type": "chat"},
+    {"title": "Other stuff", "owner": "Sales", "minutes": 10, "type": "discuss"}
+  ]
+}
